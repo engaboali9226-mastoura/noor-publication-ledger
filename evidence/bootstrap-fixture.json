@@ -1,0 +1,5 @@
+{
+  "type": "bootstrap-fixture",
+  "purpose": "GitHub ruleset enforcement, no authorization granted",
+  "source": "NOOR lifecycle issue 253"
+}
